@@ -7,3 +7,7 @@
 ## Links
 
 * [Iris with rstudio](https://machinelearningmastery.com/machine-learning-in-r-step-by-step/)
+
+## Tutorial
+
+* [Commands](Iris-Tutorial/)
