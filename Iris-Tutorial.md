@@ -27,10 +27,10 @@
   * `y <- dataset[,5]`
 
 * boxplot for each attribute on one image
-  * `par(mfrow=c(1,4))
-  * for(i in 1:4) {
-  *   boxplot(x[,i], main=names(iris)[i])
-  * }`
+  * `par(mfrow=c(1,4))`
+  * `for(i in 1:4) {`
+  *   `boxplot(x[,i], main=names(iris)[i])`
+  * `}`
 
 * barplot for class breakdown
   * `plot(y)`
