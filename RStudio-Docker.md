@@ -4,3 +4,4 @@
 * install packages
   * caret
   * ellipse
+  * install.packages("e1071")
